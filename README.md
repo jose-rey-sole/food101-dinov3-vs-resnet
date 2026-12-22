@@ -37,15 +37,12 @@ Los modelos DINO usan el token CLS con entrada de 224×224. Sobre los embeddings
 
 Los hiperparámetros de las cabezas DINOv3 se eligieron solo con validación (semilla 42; 6 valores de λ para softmax, 6 para SVM, 5 de k) y coincidieron con los usados para DINOv2. El detalle está en `results/dinov3_selection/` y `results/protocol.json`.
 
-## Mi contribución
-
-Realicé casi todo el proyecto:
+## Contribución
 
 - Diseño del protocolo experimental: cinco semillas con particiones emparejadas, auditoría de duplicados y etiquetas, y congelado de hiperparámetros antes de la evaluación final.
 - Implementación del pipeline y ejecución de los experimentos reportados aquí, en una RTX 5070 Ti Laptop.
 - Análisis y verificación de resultados: recálculo de métricas desde las predicciones guardadas (`scripts/verify_results.py`), diferencias emparejadas, matrices de confusión, UMAP y Grad-CAM.
 
-**Aporte del equipo.** Un compañero apoyó con cómputo en su PC (RTX 4070 Ti); esa repetición no está integrada en este repositorio.
 
 ## Resultados
 
