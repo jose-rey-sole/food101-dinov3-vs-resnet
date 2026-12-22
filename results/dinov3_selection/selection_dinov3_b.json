@@ -1,0 +1,185 @@
+{
+  "identity": {
+    "plan_sha256": "1eef5af42bf91adc0912fe542092d3eb9b13d8235d4956436d27046e7b048f62",
+    "protocol_sha256": "e84d10002ddfb3538607d3e53885aafd47c4d5ef4cef80daf81abd1a4374bdf3",
+    "source_sha256": {
+      "common.py": "58c35bdf8e15b30465f5e92a6492ace11481ab6a2b00107104902371c6101f4a",
+      "companion.py": "440f74f4929980e2b6eaa484fdda343dcc3240ff30beac049e6ef896d247436d",
+      "linear_heads.py": "fd3c59bfcf99219292c70fcb3046c227e69af73e9236a23c24a01ee0368e7a15",
+      "protocol.py": "8da31db61f5c39c698d9a7021ae930cf85e80afad2d7935244b8a05c6f858cea",
+      "test_companion.py": "c1c0b572db3b9d96eab3f1bb9b177dae24dac402cc2b0a04a6ccde3a993dcad9"
+    }
+  },
+  "seed": 42,
+  "criterion": "max_validation_accuracy_first_tie",
+  "parameters": {
+    "softmax": {
+      "lam": 0.001,
+      "iters": 200
+    },
+    "hinge2": {
+      "lam": 0.01,
+      "iters": 200
+    },
+    "knn": {
+      "k": 20,
+      "temperature": 0.05
+    }
+  },
+  "trials": [
+    {
+      "head": "softmax",
+      "parameters": {
+        "lam": 0,
+        "iters": 200
+      },
+      "val_acc": 0.8562747688243064,
+      "seconds": 7.958759100001771
+    },
+    {
+      "head": "softmax",
+      "parameters": {
+        "lam": 1e-06,
+        "iters": 200
+      },
+      "val_acc": 0.869220607661823,
+      "seconds": 1.4035723999986658
+    },
+    {
+      "head": "softmax",
+      "parameters": {
+        "lam": 1e-05,
+        "iters": 200
+      },
+      "val_acc": 0.8754293262879789,
+      "seconds": 1.395499900001596
+    },
+    {
+      "head": "softmax",
+      "parameters": {
+        "lam": 0.0001,
+        "iters": 200
+      },
+      "val_acc": 0.8856010568031704,
+      "seconds": 1.356691499997396
+    },
+    {
+      "head": "softmax",
+      "parameters": {
+        "lam": 0.001,
+        "iters": 200
+      },
+      "val_acc": 0.9029062087186261,
+      "seconds": 1.3323702000016056
+    },
+    {
+      "head": "softmax",
+      "parameters": {
+        "lam": 0.01,
+        "iters": 200
+      },
+      "val_acc": 0.8984147952443857,
+      "seconds": 0.7894927999986976
+    },
+    {
+      "head": "hinge2",
+      "parameters": {
+        "lam": 0,
+        "iters": 200
+      },
+      "val_acc": 0.8505944517833554,
+      "seconds": 3.7749101000008523
+    },
+    {
+      "head": "hinge2",
+      "parameters": {
+        "lam": 1e-06,
+        "iters": 200
+      },
+      "val_acc": 0.8507265521796565,
+      "seconds": 1.511971200001426
+    },
+    {
+      "head": "hinge2",
+      "parameters": {
+        "lam": 1e-05,
+        "iters": 200
+      },
+      "val_acc": 0.8528401585204756,
+      "seconds": 1.5000867999988259
+    },
+    {
+      "head": "hinge2",
+      "parameters": {
+        "lam": 0.0001,
+        "iters": 200
+      },
+      "val_acc": 0.8593130779392338,
+      "seconds": 1.655213599999115
+    },
+    {
+      "head": "hinge2",
+      "parameters": {
+        "lam": 0.001,
+        "iters": 200
+      },
+      "val_acc": 0.8807133421400264,
+      "seconds": 1.5128935000029742
+    },
+    {
+      "head": "hinge2",
+      "parameters": {
+        "lam": 0.01,
+        "iters": 200
+      },
+      "val_acc": 0.902113606340819,
+      "seconds": 1.6684851000027265
+    },
+    {
+      "head": "knn",
+      "parameters": {
+        "k": 1,
+        "temperature": 0.05
+      },
+      "val_acc": 0.8459709379128137,
+      "seconds": 0.4676056999996945
+    },
+    {
+      "head": "knn",
+      "parameters": {
+        "k": 5,
+        "temperature": 0.05
+      },
+      "val_acc": 0.86776750330251,
+      "seconds": 0.16533400000116671
+    },
+    {
+      "head": "knn",
+      "parameters": {
+        "k": 10,
+        "temperature": 0.05
+      },
+      "val_acc": 0.8698811096433289,
+      "seconds": 0.10703469999862136
+    },
+    {
+      "head": "knn",
+      "parameters": {
+        "k": 20,
+        "temperature": 0.05
+      },
+      "val_acc": 0.871334214002642,
+      "seconds": 0.117505499998515
+    },
+    {
+      "head": "knn",
+      "parameters": {
+        "k": 50,
+        "temperature": 0.05
+      },
+      "val_acc": 0.8682959048877147,
+      "seconds": 0.11958559999766294
+    }
+  ],
+  "note": "Seleccion antes de evaluar test; no se reelige por resultados de test."
+}

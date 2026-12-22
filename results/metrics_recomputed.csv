@@ -1,0 +1,14 @@
+method,modelo,backbone,cabeza,n_seeds,acc_mean,acc_std,precision_mean,precision_std,recall_mean,recall_std,f1_mean,f1_std
+dinov3_b_hinge2_matched,DINOv3-B,congelada,SVM lineal,5,93.4503,0.0531,93.4389,0.0519,93.4503,0.0531,93.4257,0.0535
+dinov3_b_softmax_matched,DINOv3-B,congelada,softmax,5,93.3988,0.0293,93.4281,0.0308,93.3988,0.0293,93.4016,0.0293
+dinov3_b_knn_matched,DINOv3-B,congelada,k-NN,5,91.0709,0.0581,91.2049,0.0628,91.0709,0.0581,91.0096,0.0597
+dinov3_s_softmax_matched,DINOv3-S,congelada,softmax,5,88.9180,0.0599,88.9082,0.0631,88.9180,0.0599,88.8893,0.0629
+dinov3_s_hinge2_matched,DINOv3-S,congelada,SVM lineal,5,88.6139,0.0476,88.5153,0.0510,88.6139,0.0476,88.5078,0.0490
+dinov2_s_softmax,DINOv2-S,congelada,softmax,5,88.5251,0.0569,88.5409,0.0588,88.5251,0.0569,88.5025,0.0580
+dinov2_s_hinge2,DINOv2-S,congelada,SVM lineal,5,88.2598,0.0461,88.1600,0.0502,88.2598,0.0461,88.1336,0.0514
+dinov3_s_knn_matched,DINOv3-S,congelada,k-NN,5,85.5905,0.0935,85.7501,0.1071,85.5905,0.0935,85.3397,0.1005
+resnet50_finetuned,ResNet-50,ajuste fino,softmax,5,85.3085,0.1432,85.3863,0.1432,85.3085,0.1432,85.2884,0.1484
+dinov2_s_knn,DINOv2-S,congelada,k-NN,5,83.6372,0.0844,83.8627,0.0937,83.6372,0.0844,83.3742,0.0878
+resnet50_softmax,ResNet-50,congelada,softmax,5,67.0139,0.0309,66.9444,0.0270,67.0139,0.0309,66.8135,0.0290
+resnet50_hinge2,ResNet-50,congelada,SVM lineal,5,63.4891,0.0859,62.9615,0.0954,63.4891,0.0859,63.1142,0.0884
+resnet50_knn,ResNet-50,congelada,k-NN,5,45.5992,0.0747,44.7466,0.0771,45.5992,0.0747,43.7663,0.0637

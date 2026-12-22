@@ -1,0 +1,4 @@
+# Conserva los bytes exactos del código que generó los resultados (sin conversión de saltos de línea)
+*.py -text
+*.json -text
+*.csv -text

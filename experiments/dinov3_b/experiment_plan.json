@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "created_date": "2026-11-15",
+  "parent_protocol_sha256": "e84d10002ddfb3538607d3e53885aafd47c4d5ef4cef80daf81abd1a4374bdf3",
+  "classes_sha256": "82199dc1d22e1e6aaddf87310e7ce894e5836f339a7f0c4ee9ac2414ee39d14d",
+  "model": "vit_base_patch16_dinov3.lvd1689m",
+  "image_size": 224,
+  "pooling": "cls_token",
+  "precision": "bf16_forward_fp16_features",
+  "backbone": "frozen",
+  "weights": {
+    "repo": "timm/vit_base_patch16_dinov3.lvd1689m",
+    "revision": "c6a5fb7d12bbd3cf3b0079253141c3332aaed7da",
+    "weight_sha256": "1f9ed8a2378d65e24bb710ba522ac9fa7be4e036d7aefb4384ce022833926332"
+  },
+  "reference_source_sha256": {
+    "common.py": "58c35bdf8e15b30465f5e92a6492ace11481ab6a2b00107104902371c6101f4a",
+    "linear_heads.py": "fd3c59bfcf99219292c70fcb3046c227e69af73e9236a23c24a01ee0368e7a15",
+    "protocol.py": "8da31db61f5c39c698d9a7021ae930cf85e80afad2d7935244b8a05c6f858cea"
+  },
+  "matched_parameters": {
+    "softmax": {
+      "lam": 0.001,
+      "iters": 200
+    },
+    "hinge2": {
+      "lam": 0.01,
+      "iters": 200
+    },
+    "knn": {
+      "k": 20,
+      "temperature": 0.05
+    }
+  },
+  "validation_grid": {
+    "lambda": [
+      0,
+      1e-06,
+      1e-05,
+      0.0001,
+      0.001,
+      0.01
+    ],
+    "k": [
+      1,
+      5,
+      10,
+      20,
+      50
+    ]
+  },
+  "selection_seed": 42,
+  "selection_metric": "validation_accuracy",
+  "tie_break": "first_grid_candidate",
+  "modes": [
+    "matched",
+    "validation_selected"
+  ],
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "expected_runs": 30,
+  "research_note": "Extension separada; no modifica protocolo v1. No seleccionar usando test; preentrenamientos distintos impiden interpretacion causal simple.",
+  "embedding_dim": 768,
+  "model_role": "capacity_ablation_85_6M_vs_21_6M_small"
+}

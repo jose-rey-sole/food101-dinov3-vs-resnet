@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "n_records": 95,
+  "n_primary": 65,
+  "n_secondary": 30,
+  "protocol_sha256": "e84d10002ddfb3538607d3e53885aafd47c4d5ef4cef80daf81abd1a4374bdf3",
+  "code_and_artifact_checks": 95,
+  "note": "95 recorded evaluations include coincident configurations; shared test; 5 ResNet backbone trainings.",
+  "winner": {
+    "model": "dinov3_b_hinge2_matched",
+    "family": "DINOv3-B",
+    "head": "hinge2",
+    "accuracy_mean": 0.9345029702970298,
+    "accuracy_sd": 0.0005308999153564402,
+    "f1_mean": 0.9342572757388853,
+    "f1_sd": 0.0005353281163077156
+  },
+  "verified_at": "2026-11-16T00:33:26.122437-05:00"
+}

@@ -1,0 +1,212 @@
+{
+  "dinov2_s_softmax": [
+    {
+      "true_class": "steak",
+      "predicted_class": "filet_mignon",
+      "mean_count": 40.8
+    },
+    {
+      "true_class": "chocolate_mousse",
+      "predicted_class": "chocolate_cake",
+      "mean_count": 26.0
+    },
+    {
+      "true_class": "tuna_tartare",
+      "predicted_class": "beef_tartare",
+      "mean_count": 26.0
+    },
+    {
+      "true_class": "filet_mignon",
+      "predicted_class": "steak",
+      "mean_count": 22.8
+    },
+    {
+      "true_class": "steak",
+      "predicted_class": "pork_chop",
+      "mean_count": 22.0
+    },
+    {
+      "true_class": "prime_rib",
+      "predicted_class": "steak",
+      "mean_count": 20.8
+    },
+    {
+      "true_class": "beef_tartare",
+      "predicted_class": "tuna_tartare",
+      "mean_count": 20.6
+    },
+    {
+      "true_class": "chocolate_cake",
+      "predicted_class": "chocolate_mousse",
+      "mean_count": 18.6
+    }
+  ],
+  "resnet50_finetuned": [
+    {
+      "true_class": "steak",
+      "predicted_class": "filet_mignon",
+      "mean_count": 35.0
+    },
+    {
+      "true_class": "filet_mignon",
+      "predicted_class": "steak",
+      "mean_count": 31.0
+    },
+    {
+      "true_class": "tuna_tartare",
+      "predicted_class": "beef_tartare",
+      "mean_count": 22.8
+    },
+    {
+      "true_class": "chocolate_cake",
+      "predicted_class": "chocolate_mousse",
+      "mean_count": 19.4
+    },
+    {
+      "true_class": "prime_rib",
+      "predicted_class": "steak",
+      "mean_count": 19.2
+    },
+    {
+      "true_class": "steak",
+      "predicted_class": "pork_chop",
+      "mean_count": 18.6
+    },
+    {
+      "true_class": "chocolate_mousse",
+      "predicted_class": "chocolate_cake",
+      "mean_count": 18.6
+    },
+    {
+      "true_class": "pork_chop",
+      "predicted_class": "steak",
+      "mean_count": 18.2
+    }
+  ],
+  "resnet50_softmax": [
+    {
+      "true_class": "steak",
+      "predicted_class": "filet_mignon",
+      "mean_count": 53.2
+    },
+    {
+      "true_class": "pulled_pork_sandwich",
+      "predicted_class": "hamburger",
+      "mean_count": 33.8
+    },
+    {
+      "true_class": "pork_chop",
+      "predicted_class": "filet_mignon",
+      "mean_count": 33.6
+    },
+    {
+      "true_class": "tuna_tartare",
+      "predicted_class": "beef_tartare",
+      "mean_count": 31.8
+    },
+    {
+      "true_class": "chocolate_mousse",
+      "predicted_class": "chocolate_cake",
+      "mean_count": 31.2
+    },
+    {
+      "true_class": "hamburger",
+      "predicted_class": "pulled_pork_sandwich",
+      "mean_count": 27.4
+    },
+    {
+      "true_class": "spaghetti_bolognese",
+      "predicted_class": "spaghetti_carbonara",
+      "mean_count": 26.4
+    },
+    {
+      "true_class": "steak",
+      "predicted_class": "prime_rib",
+      "mean_count": 24.6
+    }
+  ],
+  "dinov3_s_softmax_matched": [
+    {
+      "true_class": "steak",
+      "predicted_class": "filet_mignon",
+      "mean_count": 39.6
+    },
+    {
+      "true_class": "filet_mignon",
+      "predicted_class": "steak",
+      "mean_count": 27.0
+    },
+    {
+      "true_class": "chocolate_mousse",
+      "predicted_class": "chocolate_cake",
+      "mean_count": 23.2
+    },
+    {
+      "true_class": "prime_rib",
+      "predicted_class": "steak",
+      "mean_count": 19.8
+    },
+    {
+      "true_class": "chocolate_cake",
+      "predicted_class": "chocolate_mousse",
+      "mean_count": 19.0
+    },
+    {
+      "true_class": "steak",
+      "predicted_class": "pork_chop",
+      "mean_count": 19.0
+    },
+    {
+      "true_class": "tuna_tartare",
+      "predicted_class": "beef_tartare",
+      "mean_count": 18.8
+    },
+    {
+      "true_class": "pork_chop",
+      "predicted_class": "steak",
+      "mean_count": 18.0
+    }
+  ],
+  "dinov3_b_softmax_matched": [
+    {
+      "true_class": "steak",
+      "predicted_class": "filet_mignon",
+      "mean_count": 33.0
+    },
+    {
+      "true_class": "filet_mignon",
+      "predicted_class": "steak",
+      "mean_count": 29.8
+    },
+    {
+      "true_class": "beef_tartare",
+      "predicted_class": "tuna_tartare",
+      "mean_count": 21.2
+    },
+    {
+      "true_class": "steak",
+      "predicted_class": "prime_rib",
+      "mean_count": 18.6
+    },
+    {
+      "true_class": "prime_rib",
+      "predicted_class": "steak",
+      "mean_count": 18.6
+    },
+    {
+      "true_class": "chocolate_mousse",
+      "predicted_class": "chocolate_cake",
+      "mean_count": 17.8
+    },
+    {
+      "true_class": "tuna_tartare",
+      "predicted_class": "beef_tartare",
+      "mean_count": 16.8
+    },
+    {
+      "true_class": "chocolate_cake",
+      "predicted_class": "chocolate_mousse",
+      "mean_count": 15.2
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "protocol_sha256": "e84d10002ddfb3538607d3e53885aafd47c4d5ef4cef80daf81abd1a4374bdf3",
+  "sample_sha256": "9c27b100249bf8af687f129f5572fb958b986a89d7f31c1a9ca717ef616d2f48",
+  "n_samples": 4040,
+  "umap": {
+    "n_neighbors": 30,
+    "min_dist": 0.5,
+    "spread": 1.5,
+    "metric": "cosine",
+    "random_state": 42
+  },
+  "baseline_coordinates": "reused verified seed42 coordinates with the same sample order",
+  "note": "Independent projections; softmax prespecified for classification comparisons; no causal interpretation."
+}

@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.venv_*/
+.ipynb_checkpoints/
+
+# Datos: Food-101 se descarga con scripts/download_data.py (no se versiona)
+data/
+data_*/
+images/
+*.parquet
+
+# Pesos, checkpoints y embeddings (pesados; DINOv3 tiene licencia propia de Meta)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.npy
+*.npz
+experiments/*/weights/*.safetensors
+
+# Salidas de nuevas ejecuciones del pipeline (los resultados curados están en results/ y figures/)
+results/audit_v*/
+results/protocol_v*/
+results/features_v*/
+results/runs_v*/
+results/summary_v*/
+results/dinov3_*_v*/
+results/interrupted_*/
+replicas/
+figures/final_v*/
+*.log
+.run.lock
+
+# Secretos y entorno local
+.env
+.env.*
+*.key
+.huggingface/
+.cache/
+
+# LaTeX / temporales
+*.aux
+*.out
+*.bbl
+*.blg
+*.zip
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
