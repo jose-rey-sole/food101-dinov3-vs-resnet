@@ -39,11 +39,13 @@ Los hiperparámetros de las cabezas DINOv3 se eligieron solo con validación (se
 
 ## Mi contribución
 
+Realicé casi todo el proyecto:
+
 - Diseño del protocolo experimental: cinco semillas con particiones emparejadas, auditoría de duplicados y etiquetas, y congelado de hiperparámetros antes de la evaluación final.
-- Ejecución de los experimentos reportados aquí, en una RTX 5070 Ti Laptop. La ejecución se repartió entre dos equipos del grupo; la repetición en la otra GPU (RTX 4070 Ti) no está integrada en este repositorio.
+- Implementación del pipeline y ejecución de los experimentos reportados aquí, en una RTX 5070 Ti Laptop.
 - Análisis y verificación de resultados: recálculo de métricas desde las predicciones guardadas (`scripts/verify_results.py`), diferencias emparejadas, matrices de confusión, UMAP y Grad-CAM.
 
-**Aporte del equipo.** Compañeros del curso dieron retroalimentación sobre el diseño y la presentación, y participaron en el reparto de ejecuciones mencionado.
+**Aporte del equipo.** Un compañero apoyó con cómputo en su PC (RTX 4070 Ti); esa repetición no está integrada en este repositorio.
 
 ## Resultados
 
@@ -152,7 +154,7 @@ Los scripts de `src/` y `experiments/*/code/` conservan sin cambios los bytes co
 
 ## Créditos y referencias
 
-Proyecto realizado en equipo para el curso de Machine Learning y Deep Learning Aplicados, UTEC. Agradezco a mis compañeros de grupo por la retroalimentación y por compartir la ejecución de experimentos.
+Proyecto realizado en equipo para el curso de Machine Learning y Deep Learning Aplicados, UTEC. Agradezco a mi compañero el apoyo con el cómputo.
 
 - Bossard, L., Guillaumin, M., Van Gool, L. *Food-101 – Mining Discriminative Components with Random Forests.* ECCV 2014. Las imágenes pertenecen a sus propietarios originales; este repositorio no redistribuye el dataset (las figuras incluyen unas pocas muestras con fines ilustrativos).
 - He, K., Zhang, X., Ren, S., Sun, J. *Deep Residual Learning for Image Recognition.* CVPR 2016. arXiv:1512.03385.
